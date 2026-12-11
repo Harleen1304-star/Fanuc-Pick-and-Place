@@ -25,7 +25,7 @@ Since this was a group project, each person was assigned a different part.
 
 We used a Main Program and CALL Programs to run both programs in sequence.
 
-  <img width="400" height="400" alt="IMG_20261119_191922061" src="https://github.com/user-attachments/assets/b847c4db-171b-45cc-829c-472cc6130fd1" />
+<img width="400" alt="3D-Printed Battery Holder" src="https://github.com/user-attachments/assets/b847c4db-171b-45cc-829c-472cc6130fd1" />
 
 ## 🔧 How We Did It
 
@@ -49,25 +49,25 @@ We discussed:
 
 After understanding the project requirements and collecting the measurements, we started setting up the robot.
 
-We created the User Frame and Tool Frame and prepared the position registers needed for battery pickup and movement.
+We created the User Frame and Tool Frame and taught the robot the position registers needed for battery pickup and movement.
 
-### 3. Programming the Horizontal Battery A
+### 3. Programming the Horizontal Battery
 
 I worked on the horizontal battery pickup and movement program.
 
 I programmed the robot to pick up the battery, move it through the required positions, reach the last position, and then move backward through the same positions.
 
-Challenges and Problem Solving
+#### Challenges and Problem Solving
 
 During the project, I faced some challenges, such as figuring out how to pick up the battery and how to control the gripper.
 
 The first time I ran the robot, the gripper was closed and hit the battery. This helped me understand that I needed to learn how to open and close the gripper using the teach pendant.
 
-<img  src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0" alt="FANUC Teach Pendant Program"  height="350" style="width: auto;" />
+After understanding how the gripper worked, I realized that I could write and test the program without using the battery first. I started by testing the gripper movements on its own. Once everything worked correctly, I tested it with the battery.
+
+After that, I taught the robot the original position and approach position and programmed the position offsets to move the battery through the required positions.
+
+<img src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0" width="250" alt="FANUC Teach Pendant Program" />
 
 
-### 4. Programming the Vertical Battery B
-
-My classmate worked on the vertical battery pickup and movement program using the same project concepts.
-
-
+⭐ This project helped me gain hands-on experience with industrial robotics, robot programming, and automation systems as I continue working toward my goal of becoming a Control Engineer.
