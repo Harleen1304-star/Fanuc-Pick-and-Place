@@ -1,9 +1,6 @@
 # 🤖 FANUC Battery Pick-and-Place Automation Project
 
-<div style="font-family: 'Times New Roman'; font-size: 40px;">
-
-YOUR TEXT HERE
-
+<div style="font-family: 'Times New Roman'; font-size: 40 px;">
 
 ## Project Overview
 
