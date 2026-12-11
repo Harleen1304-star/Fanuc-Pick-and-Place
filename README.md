@@ -62,9 +62,12 @@ Challenges and Problem Solving
 During the project, I faced some challenges, such as figuring out how to pick up the battery and how to control the gripper.
 
 The first time I ran the robot, the gripper was closed and hit the battery. This helped me understand that I needed to learn how to open and close the gripper using the teach pendant.
-
-
-<img width="907" height="1901" alt="IMG_20261119_191915256" src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0" />
+<img 
+  src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0"
+  alt="FANUC Teach Pendant Program"
+  width="300"
+  style="max-width: 100%; height: auto;"
+/>
 
 ### 4. Programming the Vertical Battery B
 
