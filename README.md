@@ -25,6 +25,8 @@ Since this was a group project, each person was assigned a different part.
 
 We used a Main Program and CALL Programs to run both programs in sequence.
 
+  <img width="400" height="400" alt="IMG_20261119_191922061" src="https://github.com/user-attachments/assets/b847c4db-171b-45cc-829c-472cc6130fd1" />
+
 ## 🔧 How We Did It
 
 ### 1. Planning and Preparation
@@ -43,33 +45,30 @@ We discussed:
 - How to create the robot's trace (movement path).
 - How to create and use a User Frame and Tool Frame.
 
-  <img width="3072" height="4096" alt="IMG_20261119_191922061" src="https://github.com/user-attachments/assets/b847c4db-171b-45cc-829c-472cc6130fd1" />
-
-
 ### 2. Setting Up the Robot
 
 After understanding the project requirements and collecting the measurements, we started setting up the robot.
 
-We created the User Frame and Tool Frame and prepared the positions needed for the battery pickup and movement.
+We created the User Frame and Tool Frame and prepared the position registers needed for battery pickup and movement.
 
-### 3. Programming the Horizontal Battery
+### 3. Programming the Horizontal Battery A
 
 I worked on the horizontal battery pickup and movement program.
 
-I programmed the robot to pick up the battery, move it through the required positions, reach the last position, and move backward through the same positions.
+I programmed the robot to pick up the battery, move it through the required positions, reach the last position, and then move backward through the same positions.
 
-### 4. Programming the Vertical Battery
+Challenges and Problem Solving
+
+During the project, I faced some challenges, such as figuring out how to pick up the battery and how to control the gripper.
+
+The first time I ran the robot, the gripper was closed and hit the battery. This helped me understand that I needed to learn how to open and close the gripper using the teach pendant.
+
+<img width="400" height="400" alt="IMG_20261119_191915256" src="https://github.com/user-attachments/assets/5719fac8-d16a-4be0-821e-af9184a7386d" />
+
+
+
+### 4. Programming the Vertical Battery B
 
 My classmate worked on the vertical battery pickup and movement program using the same project concepts.
 
-
-### 5. Main Program and CALL Programs
-
-We created a Main Program to run both programs in sequence.
-
-The Main Program first called my horizontal battery program. After it finished, it called my classmate's vertical battery program.
-
-### 6. Testing the Project
-
-We tested the robot movements and battery pickup and placement to make sure the programs followed the planned sequence.
 
