@@ -1,17 +1,17 @@
 # 🤖 FANUC Battery Pick-and-Place Automation Project
 
-<div style="font-family: 'Times New Roman'; font-size: 12px;">
+<div style="font-family: 'Times New Roman'; font-size: 40px;">
 
 YOUR TEXT HERE
 
 
-## 📌 Project Overview
+## Project Overview
 
 During Fall 2026, I took a FANUC Teach Pendant course at Sinclair Community College. During this course, I learned how to use the teach pendant and different industrial automation concepts.
 
 For our class project, my classmate and I worked together to program a FANUC robot to pick up batteries and move them through different positions.
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of this project was to pick up a battery, move it through different positions, and return it to its starting position.
 
