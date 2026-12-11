@@ -63,8 +63,7 @@ During the project, I faced some challenges, such as figuring out how to pick up
 
 The first time I ran the robot, the gripper was closed and hit the battery. This helped me understand that I needed to learn how to open and close the gripper using the teach pendant.
 
-<img width="400" height="400" alt="IMG_20261119_191915256" src="https://github.com/user-attachments/assets/5719fac8-d16a-4be0-821e-af9184a7386d" />
-
+<img width="907" height="500" alt="IMG_20261119_191915256" src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0" />
 
 
 ### 4. Programming the Vertical Battery B
