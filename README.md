@@ -1,5 +1,10 @@
 # 🤖 FANUC Battery Pick-and-Place Automation Project
 
+<div style="font-family: 'Times New Roman'; font-size: 12px;">
+
+YOUR TEXT HERE
+
+
 ## 📌 Project Overview
 
 During Fall 2026, I took a FANUC Teach Pendant course at Sinclair Community College. During this course, I learned how to use the teach pendant and different industrial automation concepts.
@@ -71,3 +76,5 @@ After that, I taught the robot the original position and approach position and p
 
 
 ⭐ This project helped me gain hands-on experience with industrial robotics, robot programming, and automation systems as I continue working toward my goal of becoming a Control Engineer.
+
+</div>
