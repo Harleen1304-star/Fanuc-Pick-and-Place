@@ -54,6 +54,9 @@ For the tracing part, we created another Position Register (PR) to program the r
 - Understanding how automated equipment performs repetitive tasks
   
 
-https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%202.mp4
+# Demo Video
+
+[![Watch FANUC Robot Part 1](https://img.shields.io/badge/▶-Watch_Video-blue)](https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%201.mp4)
+
 
 
