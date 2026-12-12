@@ -1,4 +1,10 @@
-# FANUC Industrial Automation – Battery Pick and Place Project
+### FANUC Industrial Automation – Battery Pick and Place Project
+
+<div align="center">
+  <img src="images/fanuc-logo.png" alt="FANUC Logo" width="250">
+
+  <h3>Industrial Automation – Battery Pick and Place Project</h3>
+</div>
 
 During Fall 2026, I took a course where I learned how to use the FANUC robot teach pendant and learned the basic concepts of industrial automation.
 
