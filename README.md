@@ -1,77 +1,52 @@
-# 🤖 FANUC Battery Pick-and-Place Automation Project
+# FANUC Industrial Automation – Battery Pick and Place Project
+---
+During Fall 2026, I took a course where I learned how to use the FANUC robot teach pendant and learned the basic concepts of industrial automation.
 
-<div style="font-family: 'Times New Roman'; font-size: 40 px;">
+I worked on a team project with my classmate. The project consisted of picking and placing two batteries using a 3D-printed battery holder. One battery was positioned horizontally, and the other vertically. The objective was to program the FANUC robot to pick up the first battery, move it to another position, and continue moving forward through each designed position until it reached the last position. After that, the robot moved backward to the first position, then returned to its home position.
 
-## Project Overview
+Once the robot was back at the home position, it would pick up the battery again and follow the programmed path to trace the positions. After finishing the trace, the robot would place the battery back in its original position and return to the home position. My classmate programmed the same procedure for the second battery, which was positioned vertically.
+---
+## Concepts applied.
 
-During Fall 2026, I took a FANUC Teach Pendant course at Sinclair Community College. During this course, I learned how to use the teach pendant and different industrial automation concepts.
+The concepts I used during the project were:
 
-For our class project, my classmate and I worked together to program a FANUC robot to pick up batteries and move them through different positions.
+- User Frame
+- Tool Frame
+- Linear Movement
+- Offset Programming Using Position Registers
+- Labels
+- Jump Labels
+- Registers
+- IF Statements
+- Reset Counters
+- Reset the Twin
+- Call Programs
+- Macro Programs: Used to call the gripper programs to open and close the gripper when picking up and placing the batteries.
+- Wait Instructions
+---
+## Tools and Equipment Used
 
-## Project Objective
+- FANUC Robot
+- 3D-Printed Battery Holder
+- Batteries
+- FANUC Teach Pendant
+- FANUC Robot Programming Book
+---
+## Challenges
 
-The objective of this project was to pick up a battery, move it through different positions, and return it to its starting position.
+During the project, the first challenge was learning how to set up the User frame and Tool Frame correctly. Another challenge was determining where to set the first Position Register (PR) for picking up the first battery horizontally and the second Position Register (PR) for picking up the second battery vertically and then using offset programming position registers, meaning calculating X, Y, Z from PRs.
 
-Once the robot reached the last position, it moved backward through the same positions until it reached the starting position and then returned to the home position.
+We also had to figure out how to use the approach position correctly so the robot could safely move toward the battery before picking it up. This was important to make sure the robot reached the correct position, picked up the battery properly, and avoided hitting the battery holder.
 
-After returning home, the robot picked up the battery again, followed the programmed trace, and placed the battery back in its original position before returning home.
+Another challenge was programming the IF statement when the battery was moving backward. During the forward movement, the robot used the IF statement three times. However, when moving backward, I needed to change the IF statement from 3 to 2 because the last position was where the robot needed to leave the battery instead of holding it. Once the counter was equal to 2, the robot would jump to the next label and execute the next part of the program, where the gripper would release the battery and the robot would return to the home position without holding the battery.
 
-After completing my program, the Main Program started my classmate's vertical battery program, which followed the same procedure.
+For the tracing part, we created another Position Register (PR) to program the robot to trace the rectangle. We also used the previous Position Registers (PRs) that we had already created for picking up and placing the battery. This allowed the robot to pick up the battery, follow the rectangular path, place it back in its original position, and return to the home position.
+---
+## What I learned
 
-## 👩‍💻 How We Worked as a Team
-
-Since this was a group project, each person was assigned a different part.
-
-- **My part:** Horizontal battery pickup and movement program.
-- **My classmate's part:** Vertical battery pickup and movement program.
-
-We used a Main Program and CALL Programs to run both programs in sequence.
-
-<img width="400" alt="3D-Printed Battery Holder" src="https://github.com/user-attachments/assets/b847c4db-171b-45cc-829c-472cc6130fd1" />
-
-## 🔧 How We Did It
-
-### 1. Planning and Preparation
-
-Before starting the project, we first needed to understand how everything would work.
-
-We wrote down the measurements of the 3D-printed battery holder and planned how to program the robot.
-
-We discussed:
-
-- How to create and call programs.
-- Where to set the home position.
-- How to use the approach position.
-- Which position registers we needed to teach.
-- How long the robot needed to wait when picking up and placing the battery.
-- How to create the robot's trace (movement path).
-- How to create and use a User Frame and Tool Frame.
-
-### 2. Setting Up the Robot
-
-After understanding the project requirements and collecting the measurements, we started setting up the robot.
-
-We created the User Frame and Tool Frame and taught the robot the position registers needed for battery pickup and movement.
-
-### 3. Programming the Horizontal Battery
-
-I worked on the horizontal battery pickup and movement program.
-
-I programmed the robot to pick up the battery, move it through the required positions, reach the last position, and then move backward through the same positions.
-
-#### Challenges and Problem Solving
-
-During the project, I faced some challenges, such as figuring out how to pick up the battery and how to control the gripper.
-
-The first time I ran the robot, the gripper was closed and hit the battery. This helped me understand that I needed to learn how to open and close the gripper using the teach pendant.
-
-After understanding how the gripper worked, I realized that I could write and test the program without using the battery first. I started by testing the gripper movements on its own. Once everything worked correctly, I tested it with the battery.
-
-After that, I taught the robot the original position and approach position and programmed the position offsets to move the battery through the required positions.
-
-<img src="https://github.com/user-attachments/assets/ac666092-dd53-41b8-9c9a-e3ca723c4ab0" width="250" alt="FANUC Teach Pendant Program" />
-
-
-⭐ This project helped me gain hands-on experience with industrial robotics, robot programming, and automation systems as I continue working toward my goal of becoming a Control Engineer.
-
-</div>
+- Using position registers to control robot movements
+- Programming IF statements and labels to control the robot’s sequence
+- Using macro programs to open and close the gripper
+- Setting up User Frames and Tool Frames
+- Programming pick-and-place operations
+- Understanding how automated equipment performs repetitive tasks
