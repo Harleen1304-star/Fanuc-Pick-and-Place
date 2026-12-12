@@ -1,4 +1,4 @@
-### FANUC Industrial Automation – Battery Pick and Place Project
+
 
 <div align="center">
   <img src="images/fanuc-logo.png" alt="FANUC Logo" width="250">
