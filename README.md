@@ -1,12 +1,12 @@
 # FANUC Industrial Automation – Battery Pick and Place Project
----
+
 During Fall 2026, I took a course where I learned how to use the FANUC robot teach pendant and learned the basic concepts of industrial automation.
 
 I worked on a team project with my classmate. The project consisted of picking and placing two batteries using a 3D-printed battery holder. One battery was positioned horizontally, and the other vertically. The objective was to program the FANUC robot to pick up the first battery, move it to another position, and continue moving forward through each designed position until it reached the last position. After that, the robot moved backward to the first position, then returned to its home position.
 
 Once the robot was back at the home position, it would pick up the battery again and follow the programmed path to trace the positions. After finishing the trace, the robot would place the battery back in its original position and return to the home position. My classmate programmed the same procedure for the second battery, which was positioned vertically.
 
----
+
 ## Concepts applied.
 
 The concepts I used during the project were:
