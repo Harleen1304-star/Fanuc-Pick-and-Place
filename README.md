@@ -52,3 +52,8 @@ For the tracing part, we created another Position Register (PR) to program the r
 - Setting up User Frames and Tool Frames
 - Programming pick-and-place operations
 - Understanding how automated equipment performs repetitive tasks
+  
+
+https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%202.mp4
+
+
