@@ -56,6 +56,6 @@ For the tracing part, we created another Position Register (PR) to program the r
 
 # Videos
 
-[![Watch FANUC Robot Part 1](https://img.shields.io/badge/▶-Watch_Video-blue)](https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%201.mp4)
+[![Watch FANUC Robot Part 1](https://img.shields.io/badge/▶-Watch_Video-blue)](https://www.youtube.com/watch?v=Fjeuk1Xv6V8)
 
-[![Watch FANUC Robot Part 2](https://img.shields.io/badge/▶-Watch_Video-blue)](https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%202.mp4)
+[![Watch FANUC Robot Part 2](https://img.shields.io/badge/▶-Watch_Video-blue)](https://www.youtube.com/watch?v=zhbOdx44miU)
