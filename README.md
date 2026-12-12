@@ -37,7 +37,7 @@ The concepts I used during the project were:
 
 During the project, the first challenge was learning how to set up the User frame and Tool Frame correctly. Another challenge was determining where to set the first Position Register (PR) for picking up the first battery horizontally and the second Position Register (PR) for picking up the second battery vertically and then using offset programming position registers, meaning calculating X, Y, Z from PRs.
 
-We also had to figure out how to use the approach position correctly so the robot could safely move toward the battery before picking it up. This was important to make sure the robot reached the correct position, picked up the battery properly, and avoided hitting the battery holder.
+We also had to figure out how to use the approach position correctly so the robot could safely move toward the battery before picking it up. This was important to make sure the robot reached the battery properly, picked it up correctly, and avoided hitting the battery holder.
 
 Another challenge was programming the IF statement when the battery was moving backward. During the forward movement, the robot used the IF statement three times. However, when moving backward, I needed to change the IF statement from 3 to 2 because the last position was where the robot needed to leave the battery instead of holding it. Once the counter was equal to 2, the robot would jump to the next label and execute the next part of the program, where the gripper would release the battery and the robot would return to the home position without holding the battery.
 
@@ -54,9 +54,8 @@ For the tracing part, we created another Position Register (PR) to program the r
 - Understanding how automated equipment performs repetitive tasks
   
 
-# Demo Video
+# Demo Videos
 
 [![Watch FANUC Robot Part 1](https://img.shields.io/badge/▶-Watch_Video-blue)](https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%201.mp4)
 
-
-
+[![Watch FANUC Robot Part 2](https://img.shields.io/badge/▶-Watch_Video-blue)](https://github.com/Harleen1304-star/Fanuc-Pick-and-Place/blob/main/FANUC%20Robot%20Part%202.mp4)
