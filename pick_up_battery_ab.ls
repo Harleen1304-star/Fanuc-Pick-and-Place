@@ -1,0 +1,143 @@
+/PROG  PICK_UP_BATTERY_AB
+/ATTR
+OWNER		= MNEDITOR;
+COMMENT		= "";
+PROG_SIZE	= 2481;
+CREATE		= DATE 26-12-02  TIME 05:35:10;
+MODIFIED	= DATE 26-12-11  TIME 06:08:34;
+FILE_NAME	= ;
+VERSION		= 0;
+LINE_COUNT	= 112;
+MEMORY_SIZE	= 2937;
+PROTECT		= READ_WRITE;
+TCD:  STACK_SIZE	= 0,
+      TASK_PRIORITY	= 50,
+      TIME_SLICE	= 0,
+      BUSY_LAMP_OFF	= 0,
+      ABORT_REQUEST	= 0,
+      PAUSE_REQUEST	= 0;
+DEFAULT_GROUP	= 1,*,*,*,*;
+CONTROL_CODE	= 00000000 00000000;
+LOCAL_REGISTERS	= 0,0,0;
+/APPL
+/APPL
+
+AUTO_SINGULARITY_HEADER;
+  ENABLE_SINGULARITY_AVOIDANCE   : TRUE;
+  CYCLE_REFERENCE = 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0;
+  CYCLE_TARGET =   0.00 ;
+/MN
+   1:  !User_Frame ;
+   2:   ;
+   3:  UFRAME_NUM=23 ;
+   4:  UTOOL_NUM=14 ;
+   5:   ;
+   6:  !Approach and first position  ;
+   7:   ;
+   8:  PR[37,3]=PR[37,3]-25.3    ;
+   9:L PR[37] 225mm/sec FINE    ;
+  10:  CALL GRIPPER_CLOSE_FUNCTION    ;
+  11:  WAIT   1.00(sec) ;
+  12:L PR[37] 225mm/sec FINE    ;
+  13:  PR[37,3]=PR[37,3]+25.3    ;
+  14:L PR[37] 225mm/sec FINE    ;
+  15:   ;
+  16:  !Track how many times the robot ;
+  17:  !move forward ;
+  18:   ;
+  19:  R[33]=0    ;
+  20:  LBL[1] ;
+  21:  PR[37,2]=PR[37,2]+32    ;
+  22:L PR[37] 225mm/sec FINE    ;
+  23:L PR[37] 225mm/sec FINE    ;
+  24:  PR[37,3]=PR[37,3]-25.3    ;
+  25:L PR[37] 225mm/sec FINE    ;
+  26:  CALL GRIPPER_FUNCTION_OPEN    ;
+  27:  WAIT   1.00(sec) ;
+  28:  PR[37,3]=PR[37,3]+25.3    ;
+  29:L PR[37] 225mm/sec FINE    ;
+  30:L PR[37] 225mm/sec FINE    ;
+  31:  PR[37,3]=PR[37,3]-25.3    ;
+  32:L PR[37] 225mm/sec FINE    ;
+  33:  CALL GRIPPER_CLOSE_FUNCTION    ;
+  34:  WAIT   1.00(sec) ;
+  35:L PR[37] 225mm/sec FINE    ;
+  36:  PR[37,3]=PR[37,3]+25.3    ;
+  37:L PR[37] 225mm/sec FINE    ;
+  38:  !Increase registers ;
+  39:   ;
+  40:  R[33]=R[33]+1    ;
+  41:  !once the registers reach three s ;
+  42:  !jump to the next label ;
+  43:   ;
+  44:  IF R[33]=3,JMP LBL[2] ;
+  45:  JMP LBL[1] ;
+  46:   ;
+  47:  !Moving backward and track how  ;
+  48:  !times ;
+  49:   ;
+  50:  R[34]=0    ;
+  51:  LBL[2] ;
+  52:  PR[37,2]=PR[37,2]-32    ;
+  53:L PR[37] 225mm/sec FINE    ;
+  54:L PR[37] 225mm/sec FINE    ;
+  55:  PR[37,3]=PR[37,3]-25.3    ;
+  56:L PR[37] 225mm/sec FINE    ;
+  57:  CALL GRIPPER_FUNCTION_OPEN    ;
+  58:  WAIT   1.00(sec) ;
+  59:  PR[37,3]=PR[37,3]+25.3    ;
+  60:L PR[37] 225mm/sec FINE    ;
+  61:L PR[37] 225mm/sec FINE    ;
+  62:  PR[37,3]=PR[37,3]-25.3    ;
+  63:L PR[37] 225mm/sec FINE    ;
+  64:  CALL GRIPPER_CLOSE_FUNCTION    ;
+  65:  WAIT   1.00(sec) ;
+  66:L PR[37] 225mm/sec FINE    ;
+  67:  PR[37,3]=PR[37,3]+25.3    ;
+  68:L PR[37] 225mm/sec FINE    ;
+  69:   ;
+  70:  !increase register ;
+  71:   ;
+  72:  R[34]=R[34]+1    ;
+  73:   ;
+  74:  !once the register is two ;
+  75:  !jump to the next label ;
+  76:   ;
+  77:  IF R[34]=2,JMP LBL[3] ;
+  78:  JMP LBL[2] ;
+  79:  LBL[3] ;
+  80:   ;
+  81:  !This section of code  ;
+  82:  ! the gripper will leave the ;
+  83:  !battery before to go  ;
+  84:  !home position ;
+  85:   ;
+  86:L PR[37] 225mm/sec FINE    ;
+  87:L PR[37] 225mm/sec FINE    ;
+  88:  PR[37,2]=PR[37,2]-32    ;
+  89:L PR[37] 225mm/sec FINE    ;
+  90:L PR[37] 225mm/sec FINE    ;
+  91:  PR[37,3]=PR[37,3]-25    ;
+  92:L PR[37] 225mm/sec FINE    ;
+  93:  CALL GRIPPER_FUNCTION_OPEN    ;
+  94:L PR[37] 225mm/sec FINE    ;
+  95:L PR[37] 225mm/sec FINE    ;
+  96:  PR[37,3]=PR[37,3]+25    ;
+  97:L PR[37] 225mm/sec FINE    ;
+  98:   ;
+  99:  !Resetting Counters ;
+ 100:  R[33]=0    ;
+ 101:  R[34]=0    ;
+ 102:   ;
+ 103:  !Resetting Twin ;
+ 104:  PR[37]=PR[38]    ;
+ 105:   ;
+ 106:  !Go back main program and home  ;
+ 107:  !home position ;
+ 108:J PR[11] 100% FINE    ;
+ 109:   ;
+ 110:   ;
+ 111:   ;
+ 112:   ;
+/POS
+/END
