@@ -1,7 +1,6 @@
 
-
 <div align="center">
-  <img src="images/fanuc-logo.png" alt="FANUC Logo" width="250">
+  <img src="fanuc-logo.png" alt="FANUC Logo" width="250">
 
   <h3>Industrial Automation – Battery Pick and Place Project</h3>
 </div>
