@@ -7,7 +7,7 @@ I worked on a team project with my classmate. The project consisted of picking a
 Once the robot was back at the home position, it would pick up the battery again and follow the programmed path to trace the positions. After finishing the trace, the robot would place the battery back in its original position and return to the home position. My classmate programmed the same procedure for the second battery, which was positioned vertically.
 
 
-## Concepts applied.
+## Concepts applied
 
 The concepts I used during the project were:
 
@@ -24,7 +24,7 @@ The concepts I used during the project were:
 - Call Programs
 - Macro Programs: Used to call the gripper programs to open and close the gripper when picking up and placing the batteries.
 - Wait Instructions
----
+
 ## Tools and Equipment Used
 
 - FANUC Robot
@@ -32,7 +32,7 @@ The concepts I used during the project were:
 - Batteries
 - FANUC Teach Pendant
 - FANUC Robot Programming Book
----
+
 ## Challenges
 
 During the project, the first challenge was learning how to set up the User frame and Tool Frame correctly. Another challenge was determining where to set the first Position Register (PR) for picking up the first battery horizontally and the second Position Register (PR) for picking up the second battery vertically and then using offset programming position registers, meaning calculating X, Y, Z from PRs.
@@ -43,7 +43,7 @@ Another challenge was programming the IF statement when the battery was moving b
 
 For the tracing part, we created another Position Register (PR) to program the robot to trace the rectangle. We also used the previous Position Registers (PRs) that we had already created for picking up and placing the battery. This allowed the robot to pick up the battery, follow the rectangular path, place it back in its original position, and return to the home position.
 
----
+
 ## What I learned
 
 - Using position registers to control robot movements
